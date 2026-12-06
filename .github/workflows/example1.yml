@@ -1,6 +1,6 @@
 name: My First Workflow
 
-on: commit
+on: push
 
 jobs:
   hello:
